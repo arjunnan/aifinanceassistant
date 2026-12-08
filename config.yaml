@@ -1,0 +1,24 @@
+app:
+  name: "AI Finance Assistant"
+  version: "1.0.0"
+  environment: "production"
+
+llm:
+  provider: "gemini" # options: "gemini" | "openai"
+  gemini_model: "gemini-2.5-flash"
+  openai_model: "gpt-4o-mini"
+  temperature: 0.2
+  max_tokens: 1500
+
+rag:
+  persist_directory: "./chroma_db"
+  collection_name: "financial_literacy_kb"
+  top_k: 4
+
+market_data:
+  cache_ttl_seconds: 300
+  default_benchmark: "SPY"
+  risk_free_rate: 0.0425
+
+compliance:
+  enforce_disclaimer: true
